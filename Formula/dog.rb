@@ -1,11 +1,11 @@
 class Dog < Formula
   desc "Personal dog tool"
   homepage "https://github.com/griffinsin/dog"
-  version "1.0.101"
+  version "1.0.102"
   license "MIT"
   
-  url "https://github.com/griffinsin/dog/archive/refs/tags/v1.0.101.tar.gz"
-  sha256 "2314a8d4fe29b6df58e7b4f013c249018531b3cb704396d275a43d5243df74ed"
+  url "https://github.com/griffinsin/dog/archive/refs/tags/v1.0.102.tar.gz"
+  sha256 "8c65d5884cd835fb95f2d69bb63f2757d7f72e26181599dc409c70a37d448096"
   
   # Note: sha256 value will be updated automatically after GitHub release is created
 
